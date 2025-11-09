@@ -1,0 +1,43 @@
+marketing-bandit-service/
+├── main.py                      # FastAPI application entry point
+├── requirements.txt             # Python dependencies
+├── Dockerfile                   # Container definition
+├── docker-compose.yml           # Local development setup
+├── apprunner.yaml              # AWS App Runner configuration
+├── schema.sql                  # Database schema
+├── Makefile                    # Common tasks automation
+├── .env.example                # Environment variables template
+├── .gitignore                  # Git ignore patterns
+├── README.md                   # Full documentation
+├── QUICKSTART.md              # Quick start guide
+│
+├── api/                        # API layer
+│   ├── __init__.py
+│   ├── routes.py              # Main API endpoints
+│   └── health.py              # Health check endpoints
+│
+├── algorithms/                 # Bandit algorithms
+│   ├── __init__.py
+│   └── bandits.py             # Algorithm implementations
+│
+├── core/                       # Core infrastructure
+│   ├── __init__.py
+│   ├── config.py              # Configuration management
+│   ├── database.py            # Database connection
+│   └── monitoring.py          # Metrics and monitoring
+│
+├── models/                     # Data models
+│   ├── __init__.py
+│   ├── database_models.py     # SQLAlchemy models
+│   └── schemas.py             # Pydantic schemas
+│
+├── services/                   # Business logic
+│   ├── __init__.py
+│   └── bandit_service.py      # Bandit operations service
+│
+├── tests/                      # Test suite
+│   ├── __init__.py
+│   └── test_api.py            # API tests
+│
+└── docs/                       # Additional documentation
+    └── AWS_DEPLOYMENT.md      # AWS deployment guide
